@@ -1,0 +1,70 @@
+{
+    "project": "Cross-Layer Contagion of Prompt Injections in Multi-Agent Swarms",
+    "sampling": {
+        "method": "Breadth-first search",
+        "sample_size": 200,
+        "root_selection": "Highest-degree node"
+    },
+    "tool_layer": {
+        "number_of_tools": 30,
+        "assignment_seed": 42,
+        "methods": {
+            "Email-Eu-core": "Degree-proportional",
+            "CollegeMsg": "Community-based",
+            "ca-GrQc": "Hub-spoke"
+        }
+    },
+    "datasets": {
+        "Email-Eu-core": {
+            "agents": 200,
+            "tools": 30,
+            "graph_type": "DiGraph",
+            "directed": true,
+            "agent_edges": 4050,
+            "agent_density": 0.101759,
+            "agent_tool_assignments": 224,
+            "shared_tool_pairs": 840,
+            "shared_tool_density": 0.042211,
+            "matrices": {
+                "A": "A_Email_Eu_core.npz",
+                "B": "B_Email_Eu_core.npz",
+                "C": "C_Email_Eu_core.npz"
+            },
+            "agent_mapping": "agents_Email_Eu_core.json"
+        },
+        "CollegeMsg": {
+            "agents": 200,
+            "tools": 30,
+            "graph_type": "DiGraph",
+            "directed": true,
+            "agent_edges": 623,
+            "agent_density": 0.015653,
+            "agent_tool_assignments": 487,
+            "shared_tool_pairs": 4147,
+            "shared_tool_density": 0.208392,
+            "matrices": {
+                "A": "A_CollegeMsg.npz",
+                "B": "B_CollegeMsg.npz",
+                "C": "C_CollegeMsg.npz"
+            },
+            "agent_mapping": "agents_CollegeMsg.json"
+        },
+        "ca-GrQc": {
+            "agents": 200,
+            "tools": 30,
+            "graph_type": "DiGraph",
+            "directed": true,
+            "agent_edges": 3432,
+            "agent_density": 0.086231,
+            "agent_tool_assignments": 847,
+            "shared_tool_pairs": 19900,
+            "shared_tool_density": 1.0,
+            "matrices": {
+                "A": "A_ca_GrQc.npz",
+                "B": "B_ca_GrQc.npz",
+                "C": "C_ca_GrQc.npz"
+            },
+            "agent_mapping": "agents_ca_GrQc.json"
+        }
+    }
+}

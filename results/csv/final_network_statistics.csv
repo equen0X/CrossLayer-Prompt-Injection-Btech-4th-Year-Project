@@ -1,0 +1,4 @@
+Dataset,Agents,Tools,Agent edges,Agent density,Average agent degree,Shared-tool pairs,Shared-tool density,Average shared tools per connected pair,Min agents per tool,Max agents per tool,Average agents per tool
+Email-Eu-core,200,30,4050,0.1018,20.25,840,0.0422,1.0,2,13,7.47
+CollegeMsg,200,30,623,0.0157,3.12,4147,0.2084,1.86,4,62,16.23
+ca-GrQc,200,30,3432,0.0862,17.16,19900,1.0,3.06,3,200,28.23
