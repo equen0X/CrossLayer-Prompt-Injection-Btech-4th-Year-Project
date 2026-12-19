@@ -1,0 +1,4 @@
+Dataset,Total Records,Unique Nodes,Missing Values,Duplicate Records,Self Loops,Negative Source IDs,Negative Target IDs
+ca-GrQc,28980,5242,0,0,12,0,0
+email-Eu-core,25571,1005,0,0,642,0,0
+CollegeMsg,59835,1899,0,37,0,0,0
